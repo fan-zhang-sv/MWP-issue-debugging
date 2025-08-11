@@ -40,6 +40,13 @@ export default function TabLayout() {
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
         }}
       />
+      <Tabs.Screen
+        name="mwp"
+        options={{
+          title: 'MWP',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="minus.plus.batteryblock.stack.fill" color={color} />,
+        }}
+      />
     </Tabs>
   );
 }
