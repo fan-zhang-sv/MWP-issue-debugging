@@ -3,10 +3,16 @@
   "main": "expo-router/entry",
   "version": "1.0.0",
   "scripts": {
-    "start": "expo start",
+    "start": "expo start --dev-client",
+    "start:tunnel": "expo start --dev-client --tunnel",
+    "start:clear": "expo start --dev-client --clear",
     "reset-project": "node ./scripts/reset-project.js",
     "android": "expo run:android",
     "ios": "expo run:ios",
+    "android:debug": "expo run:android --variant debug",
+    "ios:debug": "expo run:ios --configuration Debug",
+    "android:release": "expo run:android --variant release",
+    "ios:release": "expo run:ios --configuration Release",
     "web": "expo start --web",
     "lint": "expo lint"
   },
@@ -97,6 +103,9 @@
     "viem": "^2.31.6",
     "wagmi": "^2.15.6",
     "zustand": "^5.0.3"
+  },
+  "resolutions": {
+    "react-native-mmkv": "^3.3.0"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
